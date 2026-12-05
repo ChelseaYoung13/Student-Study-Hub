@@ -2,4 +2,5 @@
 .DS_Store
 Thumbs.db
 .vscode/
-*.swp
+*.swp`
+.idea/
