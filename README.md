@@ -37,3 +37,30 @@ If your repository or GitHub Project board is private, grant the instructor acce
 
 ## Sources (if applicable)
 Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
+
+## Project Overview
+
+Student Study Hub is a simple website designed to help students stay organized, build better study habits, and find helpful learning resources.
+
+## Team Members
+
+- Chelsea Young
+- Kailie Morand
+
+## Project Features
+
+- Home page introducing Student Study Hub
+- About page explaining the purpose of the website
+- Contact page
+- Helpful learning resources for students
+- Simple styling and navigation
+
+## How to Use
+
+1. Open the website by opening `index.html` in a web browser.
+2. Use the navigation menu to visit the Home, About, and Contact pages.
+3. Visit the resources section to find helpful study websites.
+
+## Release Summary – Version 1.0
+
+Version 1.0 includes the completed Home, About, and Contact pages, website styling, learning resources, and the homepage browser title update.
